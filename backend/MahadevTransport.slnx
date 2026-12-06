@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MahadevTransport.API/MahadevTransport.API.csproj" />
+  <Project Path="MahadevTransport.Tests/MahadevTransport.Tests.csproj" />
+</Solution>
